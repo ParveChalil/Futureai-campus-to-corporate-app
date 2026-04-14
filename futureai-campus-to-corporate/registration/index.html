@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registration | FutureAI</title>
+    <link rel="stylesheet" href="../assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="../index.html"><span class="brand-mark">FA</span><span>FutureAI <small>Campus to Corporate</small></span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false">Menu</button>
+        <div class="nav-links">
+          <a href="../index.html">Home</a><a href="../courses/index.html">Courses</a><a class="active" href="index.html">Registration</a><a href="../testimonials/index.html">Testimony</a><a href="../profile/index.html">Profile</a><a href="../events/index.html">Events</a><a href="../contact/index.html">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" style="--hero-image: url('https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1800&q=80');">
+        <div class="hero-inner">
+          <p class="eyebrow">Registration</p>
+          <h1>Start with a short readiness conversation.</h1>
+          <p>Tell us your current stage, preferred course, and career goal. The admissions team can map the right learning path for you or your college cohort.</p>
+          <div class="hero-actions"><a class="button" href="#register">Fill the form</a><a class="button secondary" href="../courses/index.html">Compare courses</a></div>
+        </div>
+      </section>
+      <section id="register" class="section reveal">
+        <div class="section-head">
+          <div><p class="eyebrow">Apply</p><h2>FutureAI cohort interest form.</h2></div>
+          <p>This front-end demo keeps your data on this page. Connect it later to Google Forms, a CRM, email automation, or your admissions backend.</p>
+        </div>
+        <form class="card" data-form>
+          <div class="form-grid">
+            <label>Full name<input name="name" autocomplete="name" required></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required></label>
+            <label>Mobile number<input name="phone" type="tel" autocomplete="tel" required></label>
+            <label>College or company<input name="institution" required></label>
+            <label>Current stage<select name="stage" required><option value="">Select one</option><option>First or second year student</option><option>Final year student</option><option>Recent graduate</option><option>Working professional</option><option>College representative</option></select></label>
+            <label>Preferred track<select name="track" required><option value="">Select track</option><option>AI and Data Foundations</option><option>Machine Learning Studio</option><option>Generative AI for Business</option><option>Corporate Readiness Lab</option><option>College cohort partnership</option></select></label>
+            <label class="full">Career goal<textarea name="goal" placeholder="Example: I want to become a data analyst, build AI projects, or prepare my students for placements."></textarea></label>
+          </div>
+          <div class="actions" style="margin-top: 18px;"><button class="button" type="submit">Submit registration interest</button><a class="button secondary" href="../contact/index.html">Talk to admissions</a></div>
+          <p class="notice"></p>
+        </form>
+      </section>
+      <section class="section band reveal">
+        <div class="section-inner grid three">
+          <article class="card flat"><h3>Step 1</h3><p>Submit your interest with the right course or cohort preference.</p></article>
+          <article class="card flat"><h3>Step 2</h3><p>Complete a readiness check so mentors can suggest the right level.</p></article>
+          <article class="card flat"><h3>Step 3</h3><p>Join onboarding, receive the calendar, and begin project-based learning.</p></article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="footer-inner"><div><h3>FutureAI Registration</h3><p>Admissions for students, colleges, and professional cohorts.</p></div><div class="footer-links"><a href="../courses/index.html">Courses</a><a href="../contact/index.html">Contact</a><a href="../profile/index.html">Profile</a></div><p>Copyright <span data-year></span> FutureAI.</p></div></footer>
+    <script src="../assets/main.js"></script>
+  </body>
+</html>
